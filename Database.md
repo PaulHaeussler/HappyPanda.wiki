@@ -1,7 +1,7 @@
 The database will be set up automatically and will contain the following tables:
 
 ### imgs
-PK is img_hash
+PK is a compound of img_id and img_hash
 ```
 - img_id       (AI)
 - img_hash     (sha256 hash val from image bytes)
@@ -12,13 +12,13 @@ PK is img_hash
 - added        (timestamp when first added to local db)
 ```
 ### tags
-PK is tag_name
+PK is a compound of tag_id and tag_name
 ```
 - tag_id        (AI) 
 - tag_name      (e.g. ahegao, nakadashi, futanari ...)
 ```
 ### albums
-PK is ex_id
+PK is a compound of album_id and ex_id
 ```
 - album_id      (AI)
 - ex_id         (six digit identifier used by sadpanda)
@@ -53,7 +53,7 @@ Cross table to link albums with their tags, PK is a compound of both ids
 - tag_category  (e.g. female, misc, artist ...)
 ```
 ### favs
-PK is fav_id
+PK is a compound of fav_id and fav_name
 ```
 - fav_id      (AI) (1-10 are categories extracted from sadpanda)
 - fav_name
