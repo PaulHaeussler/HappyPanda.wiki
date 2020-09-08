@@ -10,7 +10,7 @@ PK is img_hash
 - img_width    (in px)
 - img_height   (in px)
 - local_path   (relative path to image, generally /[album]/[album_order]_[img_hash].jpg) [not sure about this one]
-- added        (timestamp when first added)
+- added        (timestamp when first added to local db)
 ```
 ### tags
 PK is a compound of tag_name and tag_category
@@ -18,7 +18,7 @@ PK is a compound of tag_name and tag_category
 - tag_id        (AI) 
 - tag_name      (e.g. ahegao, nakadashi, futanari ...)
 - tag_category  (e.g. female, misc, artist ...)
-- added         (timestamp when first added)
+- added         (timestamp when first added to local db)
 ```
 ### albums
 PK is ex_id
@@ -38,7 +38,7 @@ PK is ex_id
 - category      (platform categories; Doujinshi, Manga, Artist CG, Game CG, Western, Non-H, Image Set, Cosplay, Asian Porn, Misc)
 - uploader      (username of uploader)
 - fav_id        (favourite id, if in any favourites)
-- added         (timestamp when first added)
+- added         (timestamp when first added to local db)
 ```
 ### alb_img 
 Cross table to link images to their album, PK is a compound of both ids
