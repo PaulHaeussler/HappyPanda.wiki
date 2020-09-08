@@ -5,7 +5,7 @@ PK is img_hash
 ```
 - img_id       (AI)
 - img_hash     (hash val from image bytes)
-- img_page     (url to page where the image can be currently viewed on exhentai)
+- img_page     (url to page where the image can be currently viewed on sadpanda)
 - file_size    (size of image on disk in bytes)
 - img_width    (in px)
 - img_height   (in px)
@@ -24,7 +24,7 @@ PK is a compound of tag_name and tag_category
 PK is ex_id
 ```
 - album_id      (AI)
-- ex_id         (six digit identifier used by exhentai)
+- ex_id         (six digit identifier used by sadpanda)
 - album_name    (Album name, in english if available)
 - album_name_jp (Album name in japanese, if available)
 - posted        (date when first posted on exhentai)
