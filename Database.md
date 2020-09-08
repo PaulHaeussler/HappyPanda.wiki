@@ -16,8 +16,6 @@ PK is a compound of tag_name and tag_category
 ```
 - tag_id        (AI) 
 - tag_name      (e.g. ahegao, nakadashi, futanari ...)
-- tag_category  (e.g. female, misc, artist ...)
-- added         (timestamp when first added to local db)
 ```
 ### albums
 PK is ex_id
@@ -52,6 +50,7 @@ Cross table to link albums with their tags, PK is a compound of both ids
 ```
 - tag_id
 - album_id
+- tag_category  (e.g. female, misc, artist ...)
 ```
 ### favs
 PK is fav_id
