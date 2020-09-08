@@ -9,7 +9,7 @@ PK is img_hash
 - file_size    (size of image on disk in bytes)
 - img_width    (in px)
 - img_height   (in px)
-- local_path   (relative path to image, generally /[album]/[album_order]_[img_hash].jpg) [not sure about this one]
+- local_path   (relative path to image, generally /[album]/[album_order]_[img_hash].jpg)
 - added        (timestamp when first added to local db)
 ```
 ### tags
