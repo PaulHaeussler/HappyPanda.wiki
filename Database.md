@@ -45,6 +45,7 @@ Cross table to link images to their album, PK is a compound of both ids
 ```
 - img_id
 - album_id
+- order_pos (image position in album)
 ```
 ### alb_tag 
 Cross table to link albums with their tags, PK is a compound of both ids
