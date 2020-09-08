@@ -4,7 +4,7 @@ The database will be set up automatically and will contain the following tables:
 PK is img_hash
 ```
 - img_id       (AI)
-- img_hash     (hash val from image bytes)
+- img_hash     (sha256 hash val from image bytes)
 - img_page     (url to page where the image can be currently viewed on sadpanda)
 - file_size    (size of image on disk in bytes)
 - img_width    (in px)
