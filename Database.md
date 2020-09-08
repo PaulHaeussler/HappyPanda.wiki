@@ -21,11 +21,23 @@ PK is a compound of tag_name and tag_category
 - added         (timestamp when first added)
 ```
 ### albums
-PK is album name
+PK is ex_id
 ```
 - album_id      (AI)
+- ex_id         (six digit identifier used by exhentai)
 - album_name    (Album name, in english if available)
 - album_name_jp (Album name in japanese, if available)
+- posted        (date when first posted on exhentai)
+- parent        (ex_id of parent, when applicable)
+- language      (Japanese, English, ...)
+- file_size     (combined size reported by exhentai, may not be accurate, String formatted)
+- length        (no. of pages)
+- favourited    (no. favourited by other people)
+- rating_total  (no. of total ratings given)
+- rating_avg    (average of all ratings, 1-5)
+- category      (platform categories; Doujinshi, Manga, Artist CG, Game CG, Western, Non-H, Image Set, Cosplay, Asian Porn, Misc)
+- uploader      (username of uploader)
+- fav_id        (favourite id, if in any favourites)
 - added         (timestamp when first added)
 ```
 ### alb_img 
@@ -39,4 +51,10 @@ Cross table to link albums with their tags, PK is a compound of both ids
 ```
 - tag_id
 - album_id
+```
+### favs
+PK is fav_id
+```
+- fav_id      (AI) (1-10 are categories extracted from exhentai)
+- fav_name
 ```
