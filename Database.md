@@ -56,6 +56,6 @@ Cross table to link albums with their tags, PK is a compound of both ids
 ### favs
 PK is fav_id
 ```
-- fav_id      (AI) (1-10 are categories extracted from exhentai)
+- fav_id      (AI) (1-10 are categories extracted from sadpanda)
 - fav_name
 ```
