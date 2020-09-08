@@ -12,7 +12,7 @@ PK is img_hash
 - added        (timestamp when first added to local db)
 ```
 ### tags
-PK is a compound of tag_name and tag_category
+PK is tag_name
 ```
 - tag_id        (AI) 
 - tag_name      (e.g. ahegao, nakadashi, futanari ...)
