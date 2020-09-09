@@ -6,9 +6,9 @@ PK is a compound of img_id and ex_id
 - img_id       (AI)
 - ex_id        (old ID used by sadpanda)
 - img_page     (url to page where the image can be currently viewed on sadpanda)
-- file_size    (size of image on disk in bytes)
-- img_width    (in px)
-- img_height   (in px)
+- file_size    (size of image, fetched from sadpanda, string formatted)
+- img_width    (in px, from sadpanda)
+- img_height   (in px, from sadpanda)
 - added        (timestamp when first added to local db)
 ```
 ### tags
