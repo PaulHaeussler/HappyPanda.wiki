@@ -1,7 +1,7 @@
 ```
 root (user specified)
-|-> [album name]
-| |-> image files, syntax 000.jpg
+|-> [album name]_[ex_id]
+| |-> image files, syntax 00000_[ex_id].jpg
 | |-> page.html (saved original album page, in case some attributes get parsed wrong)
 ```
 
