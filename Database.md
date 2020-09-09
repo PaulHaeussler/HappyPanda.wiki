@@ -9,6 +9,7 @@ PK is a compound of img_id and ex_id
 - file_size    (size of image, fetched from sadpanda, string formatted)
 - img_width    (in px, from sadpanda)
 - img_height   (in px, from sadpanda)
+- file_type    (jpg, png, gif...)
 - added        (timestamp when first added to local db)
 ```
 ### tags
