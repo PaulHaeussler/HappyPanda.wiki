@@ -1,10 +1,10 @@
 The database will be set up automatically and will contain the following tables:
 
 ### imgs
-PK is a compound of img_id and img_hash
+PK is a compound of img_id and ex_id
 ```
 - img_id       (AI)
-- img_hash     (sha256 hash val from image bytes)
+- ex_id        (old ID used by sadpanda)
 - img_page     (url to page where the image can be currently viewed on sadpanda)
 - file_size    (size of image on disk in bytes)
 - img_width    (in px)
